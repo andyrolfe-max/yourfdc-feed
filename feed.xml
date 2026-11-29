@@ -6,33 +6,81 @@
     <atom:link href="https://news.yourfdc.au/xseefeed" rel="self" type="application/rss+xml"/>
     <description>Australia's dedicated Family Day Care news hub.</description>
     <language>en-AU</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:19:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:31:38 GMT</lastBuildDate>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
     <generator>yourfdc.au</generator>
     <item>
-      <title><![CDATA[Thriving Kids is progressing everywhere except Queensland]]></title>
+      <title><![CDATA[Kinder funding boost and new centre rollout to be halted after emphatic Coalition win]]></title>
+      <link>https://thesector.com.au/article/kinder-funding-boost-new-centre-rollout-halted-coalition-win</link>
+      <guid isPermaLink="true">https://thesector.com.au/article/kinder-funding-boost-new-centre-rollout-halted-coalition-win</guid>
+      <description><![CDATA[After securing an emphatic victory in the Victorian state election new Premier Jess Wilson is expected to follow through on a number of pre-election pledges that will likely see pausing of at least two high profile early childhood education and care (ECEC) policies.]]></description>
+      <content:encoded><![CDATA[After securing an emphatic victory in the Victorian state election new Premier Jess Wilson is expected to follow through on a number of pre-election pledges that will likely see pausing of at least two high profile early childhood education and care (ECEC) policies.]]></content:encoded>
+      <pubDate>Sun, 29 Nov 2026 23:31:33 GMT</pubDate>
+      <dc:creator><![CDATA[The Sector]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
+      <media:content url="https://api.thesector.com.au/uploads/i_Stock_1013010844_a1399c9d10.webp" medium="image"/>
+      <media:thumbnail url="https://api.thesector.com.au/uploads/i_Stock_1013010844_a1399c9d10.webp"/>
+    </item>
+    <item>
+      <title><![CDATA[Poor training, not a shortage of applicants, is stalling early learning recruitment]]></title>
+      <link>https://thesector.com.au/article/poor-training-stalling-early-learning-recruitment</link>
+      <guid isPermaLink="true">https://thesector.com.au/article/poor-training-stalling-early-learning-recruitment</guid>
+      <description><![CDATA[The organisation I work for is currently recruiting. We are a respected not-for-profit early childhood provider. On paper we should be an attractive place to work. And yet we have multiple vacant educator positions, some of which we have been trying to fill for over six months. The problem is not a lack of applicants. Each position that we advertise receives a flood of applications. The problem is the quality of applicants.]]></description>
+      <content:encoded><![CDATA[The organisation I work for is currently recruiting. We are a respected not-for-profit early childhood provider. On paper we should be an attractive place to work. And yet we have multiple vacant educator positions, some of which we have been trying to fill for over six months. The problem is not a lack of applicants. Each position that we advertise receives a flood of applications. The problem is the quality of applicants.]]></content:encoded>
+      <pubDate>Sun, 29 Nov 2026 22:31:33 GMT</pubDate>
+      <dc:creator><![CDATA[The Sector]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
+      <media:content url="https://api.thesector.com.au/uploads/i_Stock_2156354525_ddd5626115.webp" medium="image"/>
+      <media:thumbnail url="https://api.thesector.com.au/uploads/i_Stock_2156354525_ddd5626115.webp"/>
+    </item>
+    <item>
+      <title><![CDATA[KU Children’s Services marks 130 years, from three children in 1896 to 141 services]]></title>
+      <link>https://thesector.com.au/article/ku-childrens-services-marks-130-years</link>
+      <guid isPermaLink="true">https://thesector.com.au/article/ku-childrens-services-marks-130-years</guid>
+      <description><![CDATA[KU Children’s Services (KU) began life as the Kindergarten Union of NSW, and has now marked 130 years. The anniversary was marked at NSW Parliament House on Monday 23 November 2026.]]></description>
+      <content:encoded><![CDATA[KU Children’s Services (KU) began life as the Kindergarten Union of NSW, and has now marked 130 years. The anniversary was marked at NSW Parliament House on Monday 23 November 2026.]]></content:encoded>
+      <pubDate>Sun, 29 Nov 2026 21:31:33 GMT</pubDate>
+      <dc:creator><![CDATA[The Sector]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
+      <media:content url="https://api.thesector.com.au/uploads/ku_130_years_35cc9aa72b.webp" medium="image"/>
+      <media:thumbnail url="https://api.thesector.com.au/uploads/ku_130_years_35cc9aa72b.webp"/>
+    </item>
+    <item>
+      <title><![CDATA[Noah’s Ark warns the loss of early intervention capacity under Thriving Kids]]></title>
+      <link>https://thesector.com.au/article/noahs-ark-warns-loss-of-early-intervention-capacity</link>
+      <guid isPermaLink="true">https://thesector.com.au/article/noahs-ark-warns-loss-of-early-intervention-capacity</guid>
+      <description><![CDATA[With the Liberal and Nationals Coalition winning the election on Saturday, they will now need to consider how Thriving Kids is delivered, with the first targeted allied health sites due from January 2027.]]></description>
+      <content:encoded><![CDATA[With the Liberal and Nationals Coalition winning the election on Saturday, they will now need to consider how Thriving Kids is delivered, with the first targeted allied health sites due from January 2027.]]></content:encoded>
+      <pubDate>Sun, 29 Nov 2026 20:31:33 GMT</pubDate>
+      <dc:creator><![CDATA[The Sector]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
+      <media:content url="https://api.thesector.com.au/uploads/i_Stock_2262610635_54ec5804ed.webp" medium="image"/>
+      <media:thumbnail url="https://api.thesector.com.au/uploads/i_Stock_2262610635_54ec5804ed.webp"/>
+    </item>
+    <item>
+      <title><![CDATA[Study tours take educators into Finnish centres and a Danish forest kindergarten]]></title>
+      <link>https://thesector.com.au/article/study-tours-finnish-centres-danish-forest-kindergarten</link>
+      <guid isPermaLink="true">https://thesector.com.au/article/study-tours-finnish-centres-danish-forest-kindergarten</guid>
+      <description><![CDATA[Tours for Teachers, which is offering international study tours designed specifically for educators, is running two early childhood study tours in Europe in April 2027, one in Finland and one in Denmark.]]></description>
+      <content:encoded><![CDATA[Tours for Teachers, which is offering international study tours designed specifically for educators, is running two early childhood study tours in Europe in April 2027, one in Finland and one in Denmark.]]></content:encoded>
+      <pubDate>Sun, 29 Nov 2026 19:31:33 GMT</pubDate>
+      <dc:creator><![CDATA[The Sector]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
+      <media:content url="https://api.thesector.com.au/uploads/i_Stock_1340355148_ccb4325de9.webp" medium="image"/>
+      <media:thumbnail url="https://api.thesector.com.au/uploads/i_Stock_1340355148_ccb4325de9.webp"/>
+    </item>
+    <item>
+      <title><![CDATA[Family day care operator surrenders its approval]]></title>
       <link>https://thesector.com.au/article/thriving-kids-moving-everywhere-except-queensland</link>
       <guid isPermaLink="true">https://thesector.com.au/article/thriving-kids-moving-everywhere-except-queensland</guid>
       <description><![CDATA[Federal Health and Disability Minister Mark Butler has called on the Queensland Government to honour a written commitment that Premier David Crisafulli made at the National Cabinet, after Thriving Kids moved ahead in every state except Queensland.]]></description>
       <content:encoded><![CDATA[Federal Health and Disability Minister Mark Butler has called on the Queensland Government to honour a written commitment that Premier David Crisafulli made at the National Cabinet, after Thriving Kids moved ahead in every state except Queensland.]]></content:encoded>
-      <pubDate>Sun, 29 Nov 2026 17:19:50 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 13:31:33 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
       <media:content url="https://api.thesector.com.au/uploads/i_Stock_1130450506_41cbc4b4e9.webp" medium="image"/>
       <media:thumbnail url="https://api.thesector.com.au/uploads/i_Stock_1130450506_41cbc4b4e9.webp"/>
-    </item>
-    <item>
-      <title><![CDATA[Coalition win on Saturday would cap Free Kinder at 15 hours and halt kinder building funding]]></title>
-      <link>https://thesector.com.au/article/coalition-win-would-cap-free-kinder-at-15-hours</link>
-      <guid isPermaLink="true">https://thesector.com.au/article/coalition-win-would-cap-free-kinder-at-15-hours</guid>
-      <description><![CDATA[The Parliamentary Budget Office (PBO) have announced if the Coalition wins Saturday’s Victorian election, Free Kinder would be capped at 15 hours from 1 January 2028 and funding to contract new government kindergartens on school sites and Early Learning Victoria centres would cease from 1 January 2027.]]></description>
-      <content:encoded><![CDATA[The Parliamentary Budget Office (PBO) have announced if the Coalition wins Saturday’s Victorian election, Free Kinder would be capped at 15 hours from 1 January 2028 and funding to contract new government kindergartens on school sites and Early Learning Victoria centres would cease from 1 January 2027.]]></content:encoded>
-      <pubDate>Sun, 29 Nov 2026 16:19:50 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-      <media:content url="https://api.thesector.com.au/uploads/i_Stock_1499379480_d9f0a74acc.webp" medium="image"/>
-      <media:thumbnail url="https://api.thesector.com.au/uploads/i_Stock_1499379480_d9f0a74acc.webp"/>
     </item>
     <item>
       <title><![CDATA[One in 20 children starts school with a speech disorder, and a new study wants to know why]]></title>
@@ -40,23 +88,11 @@
       <guid isPermaLink="true">https://thesector.com.au/article/one-in-20-children-speech-disorder-study</guid>
       <description><![CDATA[Researchers from Murdoch Children’s Research Institute (MCRI) and the University of Melbourne are looking for 1,500 children with speech disorders, aged from three-and-a-half to 16, to take part in what MCRI has described as the largest study of its kind in Australia, it announced on 25 November.]]></description>
       <content:encoded><![CDATA[Researchers from Murdoch Children’s Research Institute (MCRI) and the University of Melbourne are looking for 1,500 children with speech disorders, aged from three-and-a-half to 16, to take part in what MCRI has described as the largest study of its kind in Australia, it announced on 25 November.]]></content:encoded>
-      <pubDate>Sun, 29 Nov 2026 15:19:50 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 12:31:33 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
       <media:content url="https://api.thesector.com.au/uploads/i_Stock_1369596152_5c4e5974c5.webp" medium="image"/>
       <media:thumbnail url="https://api.thesector.com.au/uploads/i_Stock_1369596152_5c4e5974c5.webp"/>
-    </item>
-    <item>
-      <title><![CDATA[Family day care operator surrenders its approval]]></title>
-      <link>https://thesector.com.au/article/family-day-care-operator-surrenders-its-approval</link>
-      <guid isPermaLink="true">https://thesector.com.au/article/family-day-care-operator-surrenders-its-approval</guid>
-      <description><![CDATA[Ignite Minds, which had 65 family day care residences across Melbourne, Bendigo and Shepparton, has surrendered its licence, the ABC reported on 25 November. The Victorian Early Childhood Regulatory Authority ordered the provider in August to close all of its residences for 90 days, and that suspension was due to end on Thursday 19 November.]]></description>
-      <content:encoded><![CDATA[Ignite Minds, which had 65 family day care residences across Melbourne, Bendigo and Shepparton, has surrendered its licence, the ABC reported on 25 November. The Victorian Early Childhood Regulatory Authority ordered the provider in August to close all of its residences for 90 days, and that suspension was due to end on Thursday 19 November.]]></content:encoded>
-      <pubDate>Sun, 29 Nov 2026 14:19:50 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-      <media:content url="https://api.thesector.com.au/uploads/i_Stock_1340912149_14dca65e8e.webp" medium="image"/>
-      <media:thumbnail url="https://api.thesector.com.au/uploads/i_Stock_1340912149_14dca65e8e.webp"/>
     </item>
     <item>
       <title><![CDATA[Mandatory child safety training funding falls short as demand outstrips budget]]></title>
@@ -64,7 +100,7 @@
       <guid isPermaLink="true">https://thesector.com.au/article/mandatory-child-safety-training-funding-falls-short</guid>
       <description><![CDATA[Early learning services that missed out on funding to pay staff for child safety training this year won’t get another chance until 2027–28. The Department of Education had seen the risk coming, according to its own risk management plan for its early childhood workforce subsidies.]]></description>
       <content:encoded><![CDATA[Early learning services that missed out on funding to pay staff for child safety training this year won’t get another chance until 2027–28. The Department of Education had seen the risk coming, according to its own risk management plan for its early childhood workforce subsidies.]]></content:encoded>
-      <pubDate>Sun, 29 Nov 2026 13:19:50 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 11:31:33 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
       <media:content url="https://api.thesector.com.au/uploads/i_Stock_2199174543_e880c380f8.webp" medium="image"/>
@@ -76,7 +112,7 @@
       <guid isPermaLink="true">https://thesector.com.au/article/victorian-election-goodstart-free-kinder-long-day-care-funding</guid>
       <description><![CDATA[Shadow Minister for Education Brad Rowswell has told Goodstart Early Learning that a Liberals and Nationals Government would keep Free Kinder and run an Early Learning Structural Review, in a letter dated 16 November. Mr Rowswell wrote that the Coalition had “no intention of stopping the rollout of Free Kinder”.]]></description>
       <content:encoded><![CDATA[Shadow Minister for Education Brad Rowswell has told Goodstart Early Learning that a Liberals and Nationals Government would keep Free Kinder and run an Early Learning Structural Review, in a letter dated 16 November. Mr Rowswell wrote that the Coalition had “no intention of stopping the rollout of Free Kinder”.]]></content:encoded>
-      <pubDate>Sun, 29 Nov 2026 04:19:50 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 10:31:33 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
       <media:content url="https://api.thesector.com.au/uploads/i_Stock_966437964_2afb8893c1.webp" medium="image"/>
@@ -88,11 +124,21 @@
       <guid isPermaLink="true">https://thesector.com.au/article/snaicc-independent-ecec-commission-acco-funding</guid>
       <description><![CDATA[SNAICC Council member Richard Weston has told a Senate inquiry that the proposed Early Education and Care Commission is “a significant opportunity” for Aboriginal community-controlled services, according to a SNAICC media release issued on 24 November. Mr Weston said the commission must be genuinely independent, informed by Aboriginal and Torres Strait Islander expertise and work in partnership with communities.]]></description>
       <content:encoded><![CDATA[SNAICC Council member Richard Weston has told a Senate inquiry that the proposed Early Education and Care Commission is “a significant opportunity” for Aboriginal community-controlled services, according to a SNAICC media release issued on 24 November. Mr Weston said the commission must be genuinely independent, informed by Aboriginal and Torres Strait Islander expertise and work in partnership with communities.]]></content:encoded>
-      <pubDate>Sun, 29 Nov 2026 03:19:50 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:31:33 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
       <media:content url="https://api.thesector.com.au/uploads/i_Stock_1435594547_03662c4d44.webp" medium="image"/>
       <media:thumbnail url="https://api.thesector.com.au/uploads/i_Stock_1435594547_03662c4d44.webp"/>
+    </item>
+    <item>
+      <title><![CDATA[ACT government to publish enforcement action against childcare centres - ABC News & Headlines – Australian Broadcasting Corporation]]></title>
+      <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3FQbXoyZlBwS3ZUOFg2N1hGVDNYUlhJcTVxTzJBWklpMGtGSlZpdElyNUxpUEdQZmI5OTl5eGdta0xjODV6b3V3NjdpSHBncTMtSzJQVDY3bTVxQmtpY2lGYi0tblBOZUlFSnNCbkVIWTdYZVJSVmpIWXRzVC12ejVvT0hlaFFWNjFyY1ZRNGg4aFE4ZUJCa0oxV2ZKc2otU19WNWxTWjBqdUk?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3FQbXoyZlBwS3ZUOFg2N1hGVDNYUlhJcTVxTzJBWklpMGtGSlZpdElyNUxpUEdQZmI5OTl5eGdta0xjODV6b3V3NjdpSHBncTMtSzJQVDY3bTVxQmtpY2lGYi0tblBOZUlFSnNCbkVIWTdYZVJSVmpIWXRzVC12ejVvT0hlaFFWNjFyY1ZRNGg4aFE4ZUJCa0oxV2ZKc2otU19WNWxTWjBqdUk?oc=5</guid>
+      <description><![CDATA[ACT government to publish enforcement action against childcare centres - ABC News & Headlines – Australian Broadcasting Corporation]]></description>
+      <content:encoded><![CDATA[ACT government to publish enforcement action against childcare centres - ABC News & Headlines – Australian Broadcasting Corporation]]></content:encoded>
+      <pubDate>Sat, 28 Nov 2026 21:06:45 GMT</pubDate>
+      <dc:creator><![CDATA[Australian Broadcasting Corporation]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
     </item>
     <item>
       <title><![CDATA[Scholarships of up to $36,000 for future early childhood teachers in WA - The Sector]]></title>
@@ -125,16 +171,6 @@
       <category><![CDATA[Family Day Care]]></category>
     </item>
     <item>
-      <title><![CDATA[Australia urged to lead in protecting children sexually solicited online - The Sector]]></title>
-      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxNU01DU1cxcHBUWFptVTNYZ3cwMUhMNUhWNGVPWEFxanREaXNIUjhzSzBSZERzOHJza1IyNjdzQW9jWnBmT2c3N2FhRU5FS2NTNFlfeUwyZGswTjd4b1c3cy1aLXBtM3kzLW1kRXlQeG9CVXNsR0RiLS1qWnZrcW0tUGZpa3NlV21sTW9ReHNhOA?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMijwFBVV95cUxNU01DU1cxcHBUWFptVTNYZ3cwMUhMNUhWNGVPWEFxanREaXNIUjhzSzBSZERzOHJza1IyNjdzQW9jWnBmT2c3N2FhRU5FS2NTNFlfeUwyZGswTjd4b1c3cy1aLXBtM3kzLW1kRXlQeG9CVXNsR0RiLS1qWnZrcW0tUGZpa3NlV21sTW9ReHNhOA?oc=5</guid>
-      <description><![CDATA[Australia urged to lead in protecting children sexually solicited online - The Sector]]></description>
-      <content:encoded><![CDATA[Australia urged to lead in protecting children sexually solicited online - The Sector]]></content:encoded>
-      <pubDate>Mon, 23 Nov 2026 06:10:09 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-    </item>
-    <item>
       <title><![CDATA[Community preschools in NSW oppose move towards more children, fewer staff - ABC News & Headlines – Australian Broadcasting Corporation]]></title>
       <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnpQN2ZfVmRESGU2UEgxWmM0RVVKT3VwZ2Y2T2dDei0wZmZhcHdKcW1NQnZIbXRHb1N2OTl6cGRLaGE4YjBBNXI1ZkFLMVJSaDRYbk90cWhuWTdlZEZQa1dYUU83Y0Npa0RkZmJRdUZyNGQzdHZOLXRCZ2xZX2tIWHZTVmpEMnhrRTdqZm9GZw?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnpQN2ZfVmRESGU2UEgxWmM0RVVKT3VwZ2Y2T2dDei0wZmZhcHdKcW1NQnZIbXRHb1N2OTl6cGRLaGE4YjBBNXI1ZkFLMVJSaDRYbk90cWhuWTdlZEZQa1dYUU83Y0Npa0RkZmJRdUZyNGQzdHZOLXRCZ2xZX2tIWHZTVmpEMnhrRTdqZm9GZw?oc=5</guid>
@@ -155,6 +191,16 @@
       <category><![CDATA[Family Day Care]]></category>
     </item>
     <item>
+      <title><![CDATA[Early childhood education centres are growing. Some experts are worried - SMH.com.au]]></title>
+      <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxNNjhRRGE2MUFSbmEtQkg1MzNnWlFVZTZhdW5XQnVuWEVxU1RTNGxqcEE1MVU4LWloa2ZwaHhTeUU1SF9EOFZkU3F4Q3ZZOHdBb3pydlpjTnZKaHlyT2hLaHBaWVh6LXpNWFlRbm83NmNyUHBfelVtTEM1c3dmakxYR1d4bXdDekdyRFRaSjVfUVRQeE1HZThZQ284ZW5uX1dUbWlqOWNpLWZQREdFaHNkbXpLelQzd1Y5czIzYkVyWDRnMU4wbDFPTDkwNDA?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMizAFBVV95cUxNNjhRRGE2MUFSbmEtQkg1MzNnWlFVZTZhdW5XQnVuWEVxU1RTNGxqcEE1MVU4LWloa2ZwaHhTeUU1SF9EOFZkU3F4Q3ZZOHdBb3pydlpjTnZKaHlyT2hLaHBaWVh6LXpNWFlRbm83NmNyUHBfelVtTEM1c3dmakxYR1d4bXdDekdyRFRaSjVfUVRQeE1HZThZQ284ZW5uX1dUbWlqOWNpLWZQREdFaHNkbXpLelQzd1Y5czIzYkVyWDRnMU4wbDFPTDkwNDA?oc=5</guid>
+      <description><![CDATA[Early childhood education centres are growing. Some experts are worried - SMH.com.au]]></description>
+      <content:encoded><![CDATA[Early childhood education centres are growing. Some experts are worried - SMH.com.au]]></content:encoded>
+      <pubDate>Tue, 10 Nov 2026 08:00:00 GMT</pubDate>
+      <dc:creator><![CDATA[SMH.com.au]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
+    </item>
+    <item>
       <title><![CDATA[Government responds to landmark Senate Child Safety Review: One of 23 recommendations supported - The Sector]]></title>
       <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNSG56TnVEaFJpOUlNQmNrRTgwLWJYdE12c25uR25GRkc1TDFYdjBtb0lTS0lXdnRFaGI4QjRfd1M3MGVsZ2NrUWpZNnpGY3RMbllLTk4wN0llNmtHRzJ6ek8xOUtVZ3N2OU51LThPTTZLZmpFelBzcXVXUjNWQjFzTnNEMDBGWWpjTjJSTW1UVXY?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMikAFBVV95cUxNSG56TnVEaFJpOUlNQmNrRTgwLWJYdE12c25uR25GRkc1TDFYdjBtb0lTS0lXdnRFaGI4QjRfd1M3MGVsZ2NrUWpZNnpGY3RMbllLTk4wN0llNmtHRzJ6ek8xOUtVZ3N2OU51LThPTTZLZmpFelBzcXVXUjNWQjFzTnNEMDBGWWpjTjJSTW1UVXY?oc=5</guid>
@@ -171,6 +217,16 @@
       <description><![CDATA[Family day care service investigated over alleged subsidy claims - The Sector]]></description>
       <content:encoded><![CDATA[Family day care service investigated over alleged subsidy claims - The Sector]]></content:encoded>
       <pubDate>Wed, 04 Nov 2026 08:00:00 GMT</pubDate>
+      <dc:creator><![CDATA[The Sector]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Worker Retention Payment extended to 2028: what early childhood providers need to know - The Sector]]></title>
+      <link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ2NoSXdjdGZ4RmF5TFNlMmlHMFlWU2tzbXRkWlYzenU1MGlfY0dzbkk2WGdoSVh3RHpZVFNVSk95bi1RYzNHNlE5NTYwS191eE1KbjEtUGN1T0hvRy1DUWNlOFBDX2Y5dG5xZXIyS3c0RGJ4Z0dNZTNqX1NVTFNoOXI4NVdZc04xaFpGNDhZQzF2QnhyajBJMnpnVlM1ME45M3ZPcVRPSDc0OVJ4ZmhWcWlOUHJCcUw5VUYwcGR2eExyUXYxWF9VTDYyMTJ0bDNDREt6MzY1UE5QU1BHU3c?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ2NoSXdjdGZ4RmF5TFNlMmlHMFlWU2tzbXRkWlYzenU1MGlfY0dzbkk2WGdoSVh3RHpZVFNVSk95bi1RYzNHNlE5NTYwS191eE1KbjEtUGN1T0hvRy1DUWNlOFBDX2Y5dG5xZXIyS3c0RGJ4Z0dNZTNqX1NVTFNoOXI4NVdZc04xaFpGNDhZQzF2QnhyajBJMnpnVlM1ME45M3ZPcVRPSDc0OVJ4ZmhWcWlOUHJCcUw5VUYwcGR2eExyUXYxWF9VTDYyMTJ0bDNDREt6MzY1UE5QU1BHU3c?oc=5</guid>
+      <description><![CDATA[Worker Retention Payment extended to 2028: what early childhood providers need to know - The Sector]]></description>
+      <content:encoded><![CDATA[Worker Retention Payment extended to 2028: what early childhood providers need to know - The Sector]]></content:encoded>
+      <pubDate>Mon, 02 Nov 2026 21:54:42 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
     </item>
@@ -347,16 +403,6 @@
       <category><![CDATA[Family Day Care]]></category>
     </item>
     <item>
-      <title><![CDATA[G8 Education Rolls Out Learn to Be Safe Program Nationally to Strengthen Child Safety - The Sector]]></title>
-      <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNcHJXRUs5d0xRYnNUYjlXdzZVRmQ4Z2JyODJuZnEwRGJHZF9Dd1YtaUZOSWpDLUZtcXNia1N2WVZkN0JBMHR4MFo3SzdpOUVHQWljaE1hbVFPeDVTWjlkbXZEYmJwSHIwWlpGUkUyb1ZQZnZZNFlJRlFxX3RnZ2ZGMnRGTmZ6WGs0RFVBak1uWXA?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMikAFBVV95cUxNcHJXRUs5d0xRYnNUYjlXdzZVRmQ4Z2JyODJuZnEwRGJHZF9Dd1YtaUZOSWpDLUZtcXNia1N2WVZkN0JBMHR4MFo3SzdpOUVHQWljaE1hbVFPeDVTWjlkbXZEYmJwSHIwWlpGUkUyb1ZQZnZZNFlJRlFxX3RnZ2ZGMnRGTmZ6WGs0RFVBak1uWXA?oc=5</guid>
-      <description><![CDATA[G8 Education Rolls Out Learn to Be Safe Program Nationally to Strengthen Child Safety - The Sector]]></description>
-      <content:encoded><![CDATA[G8 Education Rolls Out Learn to Be Safe Program Nationally to Strengthen Child Safety - The Sector]]></content:encoded>
-      <pubDate>Mon, 05 Oct 2026 19:01:21 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-    </item>
-    <item>
       <title><![CDATA[National childcare fund 'nonsensical' according to advocates - ABC News & Headlines – Australian Broadcasting Corporation]]></title>
       <link>https://news.google.com/rss/articles/CBMingFBVV95cUxNWEx0QkVUZ0ctNXVPa3FORTg4Ynppb1AyRGNuOXhZODZxMTJkZms5YVZMNTlYUzVmOUdrOVFWbWdTTU4ydjllWEp0QXpQRDF0UkZMUGlUY1ZzOVVVV0RYeXZHaHgyS0ZPU2JJcU43Z0xmRFZ2NlItMUJiUndTTFRER1NnR3BOTmU0NUVPNkR4NFA1WWxVM1JUYVZDU25rQQ?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMingFBVV95cUxNWEx0QkVUZ0ctNXVPa3FORTg4Ynppb1AyRGNuOXhZODZxMTJkZms5YVZMNTlYUzVmOUdrOVFWbWdTTU4ydjllWEp0QXpQRDF0UkZMUGlUY1ZzOVVVV0RYeXZHaHgyS0ZPU2JJcU43Z0xmRFZ2NlItMUJiUndTTFRER1NnR3BOTmU0NUVPNkR4NFA1WWxVM1JUYVZDU25rQQ?oc=5</guid>
@@ -373,16 +419,6 @@
       <description><![CDATA[Naracoorte integrated early years hub to add 55 ECEC places - The Sector]]></description>
       <content:encoded><![CDATA[Naracoorte integrated early years hub to add 55 ECEC places - The Sector]]></content:encoded>
       <pubDate>Sun, 04 Oct 2026 18:04:41 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-    </item>
-    <item>
-      <title><![CDATA[ECT workforce provisions to change at the end of 2026 - The Sector]]></title>
-      <link>https://news.google.com/rss/articles/CBMifkFVX3lxTE5PU2N1WnFhSDU4SDhDdGp6bFJWenFUNHgwQldQN19sWVRONVRzbHQyRHNUVXpwS3ZTSzk4NWFHblF3cnZPYkRHMVYwWkVVVzMydE5ySVFvX25Mb2F4STEtMTBVSWVhUmViMS1YRnpXOFlHYkQzallQaFc5R1lHUQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMifkFVX3lxTE5PU2N1WnFhSDU4SDhDdGp6bFJWenFUNHgwQldQN19sWVRONVRzbHQyRHNUVXpwS3ZTSzk4NWFHblF3cnZPYkRHMVYwWkVVVzMydE5ySVFvX25Mb2F4STEtMTBVSWVhUmViMS1YRnpXOFlHYkQzallQaFc5R1lHUQ?oc=5</guid>
-      <description><![CDATA[ECT workforce provisions to change at the end of 2026 - The Sector]]></description>
-      <content:encoded><![CDATA[ECT workforce provisions to change at the end of 2026 - The Sector]]></content:encoded>
-      <pubDate>Sun, 04 Oct 2026 18:04:06 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
     </item>
@@ -441,13 +477,13 @@
       <category><![CDATA[Family Day Care]]></category>
     </item>
     <item>
-      <title><![CDATA[Every child deserves to be known - The Sector]]></title>
-      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxOd2F4ZXk0OFdLRm0xUHpNSjlBY3RJbkRmUi0xa0hpSGFtSVZfSmo2NmI3c2NOSWsyeVNJYkZ5UmM5bHJKeHNsTktJaGU2YVhsYzVDQUYxV0w3TFEtRXRMRVF0TmZIVDVzdFhTeVFHN00yS3JnSjROSmotaGVNc2NSZU9fcmVyRW5QODFNVWxRTGo0ZTZpT3RVNTFCYU8?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMinAFBVV95cUxOd2F4ZXk0OFdLRm0xUHpNSjlBY3RJbkRmUi0xa0hpSGFtSVZfSmo2NmI3c2NOSWsyeVNJYkZ5UmM5bHJKeHNsTktJaGU2YVhsYzVDQUYxV0w3TFEtRXRMRVF0TmZIVDVzdFhTeVFHN00yS3JnSjROSmotaGVNc2NSZU9fcmVyRW5QODFNVWxRTGo0ZTZpT3RVNTFCYU8?oc=5</guid>
-      <description><![CDATA[Every child deserves to be known - The Sector]]></description>
-      <content:encoded><![CDATA[Every child deserves to be known - The Sector]]></content:encoded>
-      <pubDate>Tue, 22 Sep 2026 19:05:08 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
+      <title><![CDATA[Albury childcare centre shut down as safety probe launched - ABC News & Headlines – Australian Broadcasting Corporation]]></title>
+      <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxOelVlblJWeVE4Z2JReEx1WTBvWDlYSmlQbVZhelBYMWZLbHExTFN5b0xIMC0zQ0x1QklSWlhFQ0o5LU1wNnA4a2QzQ3ppbE9aam9Tb3JpRExHZWdSQzRTb3hMbE9wSVI4TGtzaDNfVUhoNUlEMnhiS2NSOHlxbWdpc1NKR3F1Qmd3SG5xQzE4LUs1bUEyU2paQVNUREtqUGoxdHRWMXRRdzQyUQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiqgFBVV95cUxOelVlblJWeVE4Z2JReEx1WTBvWDlYSmlQbVZhelBYMWZLbHExTFN5b0xIMC0zQ0x1QklSWlhFQ0o5LU1wNnA4a2QzQ3ppbE9aam9Tb3JpRExHZWdSQzRTb3hMbE9wSVI4TGtzaDNfVUhoNUlEMnhiS2NSOHlxbWdpc1NKR3F1Qmd3SG5xQzE4LUs1bUEyU2paQVNUREtqUGoxdHRWMXRRdzQyUQ?oc=5</guid>
+      <description><![CDATA[Albury childcare centre shut down as safety probe launched - ABC News & Headlines – Australian Broadcasting Corporation]]></description>
+      <content:encoded><![CDATA[Albury childcare centre shut down as safety probe launched - ABC News & Headlines – Australian Broadcasting Corporation]]></content:encoded>
+      <pubDate>Thu, 24 Sep 2026 07:00:00 GMT</pubDate>
+      <dc:creator><![CDATA[Australian Broadcasting Corporation]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
     </item>
     <item>
@@ -497,36 +533,6 @@
       <description><![CDATA[Global labour markets are shifting: what it could mean for Australia’s early childhood workforce - The Sector]]></description>
       <content:encoded><![CDATA[Global labour markets are shifting: what it could mean for Australia’s early childhood workforce - The Sector]]></content:encoded>
       <pubDate>Sun, 06 Sep 2026 21:32:07 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-    </item>
-    <item>
-      <title><![CDATA[Australia begins consultation on next action plans for Safe and Supported - The Sector]]></title>
-      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUE1hSXVodnQtRE9KZlA0bERrUTBTeV9TNXdEZ3huMHZjakRhRkF4XzVDbzdQX1l1LU5SS05PTEU0dDJNV1JMQTExX0NPV2gyeGFKR1dzUW5lU2lfMmpRNXN5WVFZZGR5LU9TbnBoUjRIQml2RWw2WFI5UDc5NzdEaEc3SnhzNzV0RDRv?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUE1hSXVodnQtRE9KZlA0bERrUTBTeV9TNXdEZ3huMHZjakRhRkF4XzVDbzdQX1l1LU5SS05PTEU0dDJNV1JMQTExX0NPV2gyeGFKR1dzUW5lU2lfMmpRNXN5WVFZZGR5LU9TbnBoUjRIQml2RWw2WFI5UDc5NzdEaEc3SnhzNzV0RDRv?oc=5</guid>
-      <description><![CDATA[Australia begins consultation on next action plans for Safe and Supported - The Sector]]></description>
-      <content:encoded><![CDATA[Australia begins consultation on next action plans for Safe and Supported - The Sector]]></content:encoded>
-      <pubDate>Wed, 02 Sep 2026 19:08:29 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-    </item>
-    <item>
-      <title><![CDATA[Senate inquiry to examine ECEC access across regional, rural and remote Australia - The Sector]]></title>
-      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaFBpTFVYX2pQemNjRjFjcncyem1BM1NSdnZzX0NDeHAxeUI4dFo0UEVyWXdIRUtsYWtzVDFUTzZ3c0MwOFZHZGs2ejJQeVV5b0syaXA5UTBMQmd4clM4aUZrbklGa20wY1RZQzdQQ0ltRVFxNUU1S291QjlpUkd0bDU1YVZ4Zm9h?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaFBpTFVYX2pQemNjRjFjcncyem1BM1NSdnZzX0NDeHAxeUI4dFo0UEVyWXdIRUtsYWtzVDFUTzZ3c0MwOFZHZGs2ejJQeVV5b0syaXA5UTBMQmd4clM4aUZrbklGa20wY1RZQzdQQ0ltRVFxNUU1S291QjlpUkd0bDU1YVZ4Zm9h?oc=5</guid>
-      <description><![CDATA[Senate inquiry to examine ECEC access across regional, rural and remote Australia - The Sector]]></description>
-      <content:encoded><![CDATA[Senate inquiry to examine ECEC access across regional, rural and remote Australia - The Sector]]></content:encoded>
-      <pubDate>Tue, 01 Sep 2026 20:20:34 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-    </item>
-    <item>
-      <title><![CDATA[Australia gets ready to celebrate our early childhood educators - The Sector]]></title>
-      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxQNGJVelhHdU1PMmlKRUdXMXpFZFpGU0k4T29MOXRmT2duOVJEMnN0S3pwZ1Z5QXFCN1gtVVRVZ1lnb1NsNV90OFJrWmRhb1BFajZCdUNHX2tyWlRaZTZUYnRGbl9pMldSNTZxRGhWTUwyWUE4V2pBNlU0cmdyNWw0TDlMVQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMigwFBVV95cUxQNGJVelhHdU1PMmlKRUdXMXpFZFpGU0k4T29MOXRmT2duOVJEMnN0S3pwZ1Z5QXFCN1gtVVRVZ1lnb1NsNV90OFJrWmRhb1BFajZCdUNHX2tyWlRaZTZUYnRGbl9pMldSNTZxRGhWTUwyWUE4V2pBNlU0cmdyNWw0TDlMVQ?oc=5</guid>
-      <description><![CDATA[Australia gets ready to celebrate our early childhood educators - The Sector]]></description>
-      <content:encoded><![CDATA[Australia gets ready to celebrate our early childhood educators - The Sector]]></content:encoded>
-      <pubDate>Sun, 30 Aug 2026 19:04:38 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
     </item>
