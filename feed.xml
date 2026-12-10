@@ -6,7 +6,7 @@
     <atom:link href="https://news.yourfdc.au/xseefeed" rel="self" type="application/rss+xml"/>
     <description>Australia's dedicated Family Day Care news hub.</description>
     <language>en-AU</language>
-    <lastBuildDate>Wed, 09 Dec 2026 22:57:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:00:19 GMT</lastBuildDate>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
     <generator>yourfdc.au</generator>
@@ -16,23 +16,11 @@
       <guid isPermaLink="true">https://thesector.com.au/article/red-nose-appoints-arthur-dimitropoulos-ceo</guid>
       <description><![CDATA[Red Nose has appointed Arthur Dimitropoulos as its new Chief Executive Officer, ahead of the national not-for-profit’s 50th anniversary.]]></description>
       <content:encoded><![CDATA[Red Nose has appointed Arthur Dimitropoulos as its new Chief Executive Officer, ahead of the national not-for-profit’s 50th anniversary.]]></content:encoded>
-      <pubDate>Wed, 09 Dec 2026 22:57:12 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 11:00:16 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
       <media:content url="https://api.thesector.com.au/uploads/cover_844x488_76e5fa36d7.webp" medium="image"/>
       <media:thumbnail url="https://api.thesector.com.au/uploads/cover_844x488_76e5fa36d7.webp"/>
-    </item>
-    <item>
-      <title><![CDATA[New report calls for $17 billion childcare subsidy to shift]]></title>
-      <link>https://thesector.com.au/article/cpd-report-market-settings-child-care-subsidy</link>
-      <guid isPermaLink="true">https://thesector.com.au/article/cpd-report-market-settings-child-care-subsidy</guid>
-      <description><![CDATA[A new CPD report finds little link between cost and quality in long day care and says the market settings behind the $17 billion Child Care Subsidy are not directing services to where they are needed.]]></description>
-      <content:encoded><![CDATA[A new CPD report finds little link between cost and quality in long day care and says the market settings behind the $17 billion Child Care Subsidy are not directing services to where they are needed.]]></content:encoded>
-      <pubDate>Wed, 09 Dec 2026 21:57:12 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-      <media:content url="https://api.thesector.com.au/uploads/picflow_calc_3911238fbc.webp" medium="image"/>
-      <media:thumbnail url="https://api.thesector.com.au/uploads/picflow_calc_3911238fbc.webp"/>
     </item>
     <item>
       <title><![CDATA[Almost 2,000 early childhood educators move into primary school teaching each year]]></title>
@@ -40,7 +28,7 @@
       <guid isPermaLink="true">https://thesector.com.au/article/child-carers-moving-primary-school-teaching</guid>
       <description><![CDATA[A Jobs and Skills Australia dataset shows early childhood educator to primary school teacher was one of the most popular occupational moves, with 1,970 in 2021-22.]]></description>
       <content:encoded><![CDATA[A Jobs and Skills Australia dataset shows early childhood educator to primary school teacher was one of the most popular occupational moves, with 1,970 in 2021-22.]]></content:encoded>
-      <pubDate>Wed, 09 Dec 2026 20:57:12 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 10:00:16 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
       <media:content url="https://api.thesector.com.au/uploads/jsa_mobility_cover_pexels_8423430_844x488_pf_43dca11546.webp" medium="image"/>
@@ -52,23 +40,35 @@
       <guid isPermaLink="true">https://thesector.com.au/article/most-educators-surveyed-use-ai-early-learning-guidance</guid>
       <description><![CDATA[A new study of Australian early childhood educators has found that generative artificial intelligence (AI) users outnumbered non-users in the sample, with 65 per cent of the 75 participants (49 people) reporting that they use it for work-related purposes while 35 per cent (26 people) reported not using it. Generative AI tools such as ChatGPT, Claude and DeepSeek generate novel content by learning patterns from vast training datasets, producing text, images, audio and video.]]></description>
       <content:encoded><![CDATA[A new study of Australian early childhood educators has found that generative artificial intelligence (AI) users outnumbered non-users in the sample, with 65 per cent of the 75 participants (49 people) reporting that they use it for work-related purposes while 35 per cent (26 people) reported not using it. Generative AI tools such as ChatGPT, Claude and DeepSeek generate novel content by learning patterns from vast training datasets, producing text, images, audio and video.]]></content:encoded>
-      <pubDate>Wed, 09 Dec 2026 19:57:12 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 09:00:16 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
       <media:content url="https://api.thesector.com.au/uploads/option_1_pexels_4348375_laptop_tablet_art_supplies_844x488_01758e238f.webp" medium="image"/>
       <media:thumbnail url="https://api.thesector.com.au/uploads/option_1_pexels_4348375_laptop_tablet_art_supplies_844x488_01758e238f.webp"/>
     </item>
     <item>
-      <title><![CDATA[New grants of up to $25,000 open for all providers]]></title>
+      <title><![CDATA[New WA grants of up to $25,000 open to early childhood providers]]></title>
       <link>https://thesector.com.au/article/wa-attraction-retention-grants-25000-educators</link>
       <guid isPermaLink="true">https://thesector.com.au/article/wa-attraction-retention-grants-25000-educators</guid>
       <description><![CDATA[A second round of attraction and retention grants to support early childhood workers in the early childhood education and care (ECEC), family day care and outside-school-hours care sectors is now open in Western Australia.]]></description>
       <content:encoded><![CDATA[A second round of attraction and retention grants to support early childhood workers in the early childhood education and care (ECEC), family day care and outside-school-hours care sectors is now open in Western Australia.]]></content:encoded>
-      <pubDate>Wed, 09 Dec 2026 18:57:12 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 08:00:16 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
       <media:content url="https://api.thesector.com.au/uploads/option_1_pexels_4101416_application_clipboard_844x488_pf_7bdd939546.webp" medium="image"/>
       <media:thumbnail url="https://api.thesector.com.au/uploads/option_1_pexels_4101416_application_clipboard_844x488_pf_7bdd939546.webp"/>
+    </item>
+    <item>
+      <title><![CDATA[Early Learning Commission sets tougher tests for staffing waivers in new policy for NSW services]]></title>
+      <link>https://thesector.com.au/article/nsw-early-learning-commission-tougher-tests-staffing-waivers</link>
+      <guid isPermaLink="true">https://thesector.com.au/article/nsw-early-learning-commission-tougher-tests-staffing-waivers</guid>
+      <description><![CDATA[The NSW Early Learning Commission, the state’s regulator for early childhood education and care, has published version 2.0 of its waiver policy.]]></description>
+      <content:encoded><![CDATA[The NSW Early Learning Commission, the state’s regulator for early childhood education and care, has published version 2.0 of its waiver policy.]]></content:encoded>
+      <pubDate>Thu, 10 Dec 2026 07:00:16 GMT</pubDate>
+      <dc:creator><![CDATA[The Sector]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
+      <media:content url="https://api.thesector.com.au/uploads/nsw_waiver_cover_844x488_pf_d79236f0ea.webp" medium="image"/>
+      <media:thumbnail url="https://api.thesector.com.au/uploads/nsw_waiver_cover_844x488_pf_d79236f0ea.webp"/>
     </item>
     <item>
       <title><![CDATA[Childcare funding leaves $317 million in grants unspent with most programs still in trial or planning]]></title>
@@ -76,29 +76,39 @@
       <guid isPermaLink="true">https://thesector.com.au/article/grants-unspent</guid>
       <description><![CDATA[The NSW Childcare and Economic Opportunity Fund Board’s 2025–26 annual report, submitted to the Minister for Education and Early Learning for tabling in the NSW Parliament, has identified that the Fund spent $74.6 million on grants, against a grants budget of $391.5 million.]]></description>
       <content:encoded><![CDATA[The NSW Childcare and Economic Opportunity Fund Board’s 2025–26 annual report, submitted to the Minister for Education and Early Learning for tabling in the NSW Parliament, has identified that the Fund spent $74.6 million on grants, against a grants budget of $391.5 million.]]></content:encoded>
-      <pubDate>Wed, 09 Dec 2026 09:57:12 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 22:00:16 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
       <media:content url="https://api.thesector.com.au/uploads/016_U067_2663b53539.webp" medium="image"/>
       <media:thumbnail url="https://api.thesector.com.au/uploads/016_U067_2663b53539.webp"/>
     </item>
     <item>
-      <title><![CDATA[Montessori Academy launches Australian-first technology to flag child safety risks in real time - The Sector]]></title>
-      <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxOT3RpZkVaWTBwT1ROdnN6QTQ1anE4NlJEQW5Mc25feS04a2UtZElFaEQzZXNubkF0Z1hJWWRxSDRYVlNIT0hLeEFhcElxZVhSaXl5UlhJMkI4VDJsNTdSQzZDZVdENjVibnljQkl2cEF0YWw5WFpuR09JdDJhU1MyMDEyeDc0ckNXVUwyNFFpS1owYjNYN2Yw?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMilwFBVV95cUxOT3RpZkVaWTBwT1ROdnN6QTQ1anE4NlJEQW5Mc25feS04a2UtZElFaEQzZXNubkF0Z1hJWWRxSDRYVlNIT0hLeEFhcElxZVhSaXl5UlhJMkI4VDJsNTdSQzZDZVdENjVibnljQkl2cEF0YWw5WFpuR09JdDJhU1MyMDEyeDc0ckNXVUwyNFFpS1owYjNYN2Yw?oc=5</guid>
-      <description><![CDATA[Montessori Academy launches Australian-first technology to flag child safety risks in real time - The Sector]]></description>
-      <content:encoded><![CDATA[Montessori Academy launches Australian-first technology to flag child safety risks in real time - The Sector]]></content:encoded>
-      <pubDate>Mon, 07 Dec 2026 19:33:47 GMT</pubDate>
+      <title><![CDATA[Most educators surveyed already use AI at work, and researchers say early learning needs its own guidance - The Sector]]></title>
+      <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxPY0FBTWVGYW1uMklVMXZqSjlVX1dqdlpTMXV5THE4Sk1GVVVEQlE4WEZZcjhvMi0zSDcwZW4tQm1takpoX3oxcmR5S2JRcXdZTzAzZzVZNldXOVQ2UlB6Ylh1OC1yMGhZSEtMMk94RkcyZmxzYkp4Mk0wdm5KRzlaVVBaSzBCNThhdi1kc3N6aTk?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMikAFBVV95cUxPY0FBTWVGYW1uMklVMXZqSjlVX1dqdlpTMXV5THE4Sk1GVVVEQlE4WEZZcjhvMi0zSDcwZW4tQm1takpoX3oxcmR5S2JRcXdZTzAzZzVZNldXOVQ2UlB6Ylh1OC1yMGhZSEtMMk94RkcyZmxzYkp4Mk0wdm5KRzlaVVBaSzBCNThhdi1kc3N6aTk?oc=5</guid>
+      <description><![CDATA[Most educators surveyed already use AI at work, and researchers say early learning needs its own guidance - The Sector]]></description>
+      <content:encoded><![CDATA[Most educators surveyed already use AI at work, and researchers say early learning needs its own guidance - The Sector]]></content:encoded>
+      <pubDate>Wed, 09 Dec 2026 21:08:19 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
     </item>
     <item>
-      <title><![CDATA[2026 National family day care winners celebrated for going above and beyond - The Sector]]></title>
-      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnbXQ4SlFxUXI0TkxrYS1DazMzSTVaTnAyWmJId3czZmdJdllHQml2THB6TFFyQUVhb1FXR3dzQVJNVGNLcVhOMW82UEdVd0FxTUlqVHltX3BySnpt?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnbXQ4SlFxUXI0TkxrYS1DazMzSTVaTnAyWmJId3czZmdJdllHQml2THB6TFFyQUVhb1FXR3dzQVJNVGNLcVhOMW82UEdVd0FxTUlqVHltX3BySnpt?oc=5</guid>
-      <description><![CDATA[2026 National family day care winners celebrated for going above and beyond - The Sector]]></description>
-      <content:encoded><![CDATA[2026 National family day care winners celebrated for going above and beyond - The Sector]]></content:encoded>
-      <pubDate>Wed, 02 Dec 2026 19:03:18 GMT</pubDate>
+      <title><![CDATA[New grants of up to $25,000 open for all providers - The Sector]]></title>
+      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxOUk9ZSDVFaS00ZHlUMkFHOVdRaHRGeVFDSVVnazZGV00zcFZiM194SEk2VnJpUGdINjh2bFNScFczOTNtNmg0NWlBWk52a1g3R2E1eW1ldFJYd3FHWXdlSFNBbFRyMjZONXhtY3dCZ0RlZk14Yi1JcWZ0RGQ1UENQcC04MzIydw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMihgFBVV95cUxOUk9ZSDVFaS00ZHlUMkFHOVdRaHRGeVFDSVVnazZGV00zcFZiM194SEk2VnJpUGdINjh2bFNScFczOTNtNmg0NWlBWk52a1g3R2E1eW1ldFJYd3FHWXdlSFNBbFRyMjZONXhtY3dCZ0RlZk14Yi1JcWZ0RGQ1UENQcC04MzIydw?oc=5</guid>
+      <description><![CDATA[New grants of up to $25,000 open for all providers - The Sector]]></description>
+      <content:encoded><![CDATA[New grants of up to $25,000 open for all providers - The Sector]]></content:encoded>
+      <pubDate>Wed, 09 Dec 2026 19:30:28 GMT</pubDate>
+      <dc:creator><![CDATA[The Sector]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
+    </item>
+    <item>
+      <title><![CDATA[2026 National Goodies Award winners announced - The Sector]]></title>
+      <link>https://news.google.com/rss/articles/CBMid0FVX3lxTFBhQmcyVXhGT18zVklzXzJDemFQc3lSdFN1WDByeFExTFVHV1pZa1VOZUVLcnFrc0QySVdNXzlLaGs5T2Z3UUFZaXRhU0ljNWtvSWUyTFpYSV94ZmFJWUVUZkZfVEhnNEM2U3UxU1BaS0Jsci1tQWdn?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMid0FVX3lxTFBhQmcyVXhGT18zVklzXzJDemFQc3lSdFN1WDByeFExTFVHV1pZa1VOZUVLcnFrc0QySVdNXzlLaGs5T2Z3UUFZaXRhU0ljNWtvSWUyTFpYSV94ZmFJWUVUZkZfVEhnNEM2U3UxU1BaS0Jsci1tQWdn?oc=5</guid>
+      <description><![CDATA[2026 National Goodies Award winners announced - The Sector]]></description>
+      <content:encoded><![CDATA[2026 National Goodies Award winners announced - The Sector]]></content:encoded>
+      <pubDate>Mon, 07 Dec 2026 19:03:40 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
     </item>
@@ -110,6 +120,16 @@
       <content:encoded><![CDATA[Setting the Pace: Fraser Coast educator named Australia’s best - The Courier Mail]]></content:encoded>
       <pubDate>Wed, 02 Dec 2026 01:45:20 GMT</pubDate>
       <dc:creator><![CDATA[The Courier Mail]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Scholarships of up to $36,000 for future early childhood teachers in WA - The Sector]]></title>
+      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxNaGU0c0pnMGNOMFlUQkhTNXRZVE13dHFGZWFtRUp0dmVhdFJCMEZWYndWM3p3VWVRcXpBbDFjWmh1bmFWYVcwQXZEbmNDRTlqVFpqSkF5SlZzZW1obERCd1VZNkxNVnE3U3VHMk94VTMwWDJKRHJrYllOdUU4MTYzbXZOSUljQQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMihgFBVV95cUxNaGU0c0pnMGNOMFlUQkhTNXRZVE13dHFGZWFtRUp0dmVhdFJCMEZWYndWM3p3VWVRcXpBbDFjWmh1bmFWYVcwQXZEbmNDRTlqVFpqSkF5SlZzZW1obERCd1VZNkxNVnE3U3VHMk94VTMwWDJKRHJrYllOdUU4MTYzbXZOSUljQQ?oc=5</guid>
+      <description><![CDATA[Scholarships of up to $36,000 for future early childhood teachers in WA - The Sector]]></description>
+      <content:encoded><![CDATA[Scholarships of up to $36,000 for future early childhood teachers in WA - The Sector]]></content:encoded>
+      <pubDate>Tue, 24 Nov 2026 20:44:19 GMT</pubDate>
+      <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
     </item>
     <item>
@@ -208,7 +228,7 @@
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMipAFBVV95cUxNNW1SSzdZZjV2dzJmUXpCODY5ZDBGX0kzNXppUkUyd0JpVkpfQ25NVHBfN0Y3eWxMbE1vNHl3amgyRDAwRkJCTWRfNG4xdEFCYUwyYl9LT0ZKRW4zWFVPdGdCVm5hZVRFODN5Vlg2aERhVl94LThZVEp3WnE5Nmp2aG1JbHg3U1BYTUVwZk5nVWl3aG54RXk0VmNkbW9ybGM3cS15UA?oc=5</guid>
       <description><![CDATA[How to help Australia’s early learning system thrive - ABC Religion & Ethics - ABC News & Headlines – Australian Broadcasting Corporation]]></description>
       <content:encoded><![CDATA[How to help Australia’s early learning system thrive - ABC Religion & Ethics - ABC News & Headlines – Australian Broadcasting Corporation]]></content:encoded>
-      <pubDate>Mon, 02 Nov 2026 08:00:00 GMT</pubDate>
+      <pubDate>Sun, 01 Nov 2026 07:00:00 GMT</pubDate>
       <dc:creator><![CDATA[Australian Broadcasting Corporation]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
     </item>
@@ -365,6 +385,16 @@
       <category><![CDATA[Family Day Care]]></category>
     </item>
     <item>
+      <title><![CDATA[National childcare fund 'nonsensical' according to advocates - ABC News & Headlines – Australian Broadcasting Corporation]]></title>
+      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxNWEx0QkVUZ0ctNXVPa3FORTg4Ynppb1AyRGNuOXhZODZxMTJkZms5YVZMNTlYUzVmOUdrOVFWbWdTTU4ydjllWEp0QXpQRDF0UkZMUGlUY1ZzOVVVV0RYeXZHaHgyS0ZPU2JJcU43Z0xmRFZ2NlItMUJiUndTTFRER1NnR3BOTmU0NUVPNkR4NFA1WWxVM1JUYVZDU25rQQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMingFBVV95cUxNWEx0QkVUZ0ctNXVPa3FORTg4Ynppb1AyRGNuOXhZODZxMTJkZms5YVZMNTlYUzVmOUdrOVFWbWdTTU4ydjllWEp0QXpQRDF0UkZMUGlUY1ZzOVVVV0RYeXZHaHgyS0ZPU2JJcU43Z0xmRFZ2NlItMUJiUndTTFRER1NnR3BOTmU0NUVPNkR4NFA1WWxVM1JUYVZDU25rQQ?oc=5</guid>
+      <description><![CDATA[National childcare fund 'nonsensical' according to advocates - ABC News & Headlines – Australian Broadcasting Corporation]]></description>
+      <content:encoded><![CDATA[National childcare fund 'nonsensical' according to advocates - ABC News & Headlines – Australian Broadcasting Corporation]]></content:encoded>
+      <pubDate>Mon, 05 Oct 2026 07:00:00 GMT</pubDate>
+      <dc:creator><![CDATA[Australian Broadcasting Corporation]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
+    </item>
+    <item>
       <title><![CDATA[Naracoorte integrated early years hub to add 55 ECEC places - The Sector]]></title>
       <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWhaODU1WUxud3JMN1F2VDBWazZLTVA1cGNJZklid3M4a1V3RVFUanEtUnE4SEFIVkRVV2RtN1ZSOTg3bm9ZX2dWWHp5LUZaWWxablgxMEhiaWU4eWhjelU3OE5aeHJFb01tR05BaEc2UWIxaWRKVHhTZzN1NU9oZUl0U1hFUmoySWdjNmF1bEFwajA?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWhaODU1WUxud3JMN1F2VDBWazZLTVA1cGNJZklid3M4a1V3RVFUanEtUnE4SEFIVkRVV2RtN1ZSOTg3bm9ZX2dWWHp5LUZaWWxablgxMEhiaWU4eWhjelU3OE5aeHJFb01tR05BaEc2UWIxaWRKVHhTZzN1NU9oZUl0U1hFUmoySWdjNmF1bEFwajA?oc=5</guid>
@@ -495,36 +525,6 @@
       <description><![CDATA[Private equity is reshaping childcare: what does it mean for Australia? - The Sector]]></description>
       <content:encoded><![CDATA[Private equity is reshaping childcare: what does it mean for Australia? - The Sector]]></content:encoded>
       <pubDate>Sun, 13 Sep 2026 19:06:23 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-    </item>
-    <item>
-      <title><![CDATA[Quality childcare can help vulnerable children catch up - The Sector]]></title>
-      <link>https://news.google.com/rss/articles/CBMipwFBVV95cUxNRXJVdERJMlotSHN6Uk5DZ3duUll3b3hYLW9ZSTlJWExTMG9GeUsyZUZYM0J3V3BGaEhrdkNsbml2bks1Q29acjZJNXJBQmJPeG1hb01PUlQ5Z0RaRGUxUXpUMWxTYWx6VVdnNXJwbzZURFRNU0pPLWVxNXJFcnNvWDFxLWEwajhXOEMtSERaNGtpR3RhY3ZVR2lLa3MwX3h6R3N0NlgxTQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMipwFBVV95cUxNRXJVdERJMlotSHN6Uk5DZ3duUll3b3hYLW9ZSTlJWExTMG9GeUsyZUZYM0J3V3BGaEhrdkNsbml2bks1Q29acjZJNXJBQmJPeG1hb01PUlQ5Z0RaRGUxUXpUMWxTYWx6VVdnNXJwbzZURFRNU0pPLWVxNXJFcnNvWDFxLWEwajhXOEMtSERaNGtpR3RhY3ZVR2lLa3MwX3h6R3N0NlgxTQ?oc=5</guid>
-      <description><![CDATA[Quality childcare can help vulnerable children catch up - The Sector]]></description>
-      <content:encoded><![CDATA[Quality childcare can help vulnerable children catch up - The Sector]]></content:encoded>
-      <pubDate>Thu, 10 Sep 2026 19:04:32 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-    </item>
-    <item>
-      <title><![CDATA[Global labour markets are shifting: what it could mean for Australia’s early childhood workforce - The Sector]]></title>
-      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWhpTDNjODFYVlBDcnB0OG03eTFzTmwyMWU2Y1dPbkZMZk9BYW5kQW8tVldNa1ExaFlFdUZaLS1OZG1Ga0V5b1lvNmczTDVPVGFmb180cmwxR19jSG5FS25EZ2dRd2hibkxlQnRldFlDR21uc3RRaGcxYmdQcFl4YWtFTE5LZw?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWhpTDNjODFYVlBDcnB0OG03eTFzTmwyMWU2Y1dPbkZMZk9BYW5kQW8tVldNa1ExaFlFdUZaLS1OZG1Ga0V5b1lvNmczTDVPVGFmb180cmwxR19jSG5FS25EZ2dRd2hibkxlQnRldFlDR21uc3RRaGcxYmdQcFl4YWtFTE5LZw?oc=5</guid>
-      <description><![CDATA[Global labour markets are shifting: what it could mean for Australia’s early childhood workforce - The Sector]]></description>
-      <content:encoded><![CDATA[Global labour markets are shifting: what it could mean for Australia’s early childhood workforce - The Sector]]></content:encoded>
-      <pubDate>Sun, 06 Sep 2026 21:32:07 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-    </item>
-    <item>
-      <title><![CDATA[Australia begins consultation on next action plans for Safe and Supported - The Sector]]></title>
-      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUE1hSXVodnQtRE9KZlA0bERrUTBTeV9TNXdEZ3huMHZjakRhRkF4XzVDbzdQX1l1LU5SS05PTEU0dDJNV1JMQTExX0NPV2gyeGFKR1dzUW5lU2lfMmpRNXN5WVFZZGR5LU9TbnBoUjRIQml2RWw2WFI5UDc5NzdEaEc3SnhzNzV0RDRv?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUE1hSXVodnQtRE9KZlA0bERrUTBTeV9TNXdEZ3huMHZjakRhRkF4XzVDbzdQX1l1LU5SS05PTEU0dDJNV1JMQTExX0NPV2gyeGFKR1dzUW5lU2lfMmpRNXN5WVFZZGR5LU9TbnBoUjRIQml2RWw2WFI5UDc5NzdEaEc3SnhzNzV0RDRv?oc=5</guid>
-      <description><![CDATA[Australia begins consultation on next action plans for Safe and Supported - The Sector]]></description>
-      <content:encoded><![CDATA[Australia begins consultation on next action plans for Safe and Supported - The Sector]]></content:encoded>
-      <pubDate>Wed, 02 Sep 2026 19:08:29 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
     </item>
