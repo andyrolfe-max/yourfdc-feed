@@ -6,7 +6,7 @@
     <atom:link href="https://news.yourfdc.au/xseefeed" rel="self" type="application/rss+xml"/>
     <description>Australia's dedicated Family Day Care news hub.</description>
     <language>en-AU</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:34:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:59:26 GMT</lastBuildDate>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
     <generator>yourfdc.au</generator>
@@ -16,7 +16,7 @@
       <guid isPermaLink="true">https://thesector.com.au/article/snaicc-early-years-support-6-4-million-extension</guid>
       <description><![CDATA[SNAICC – National Voice for our Children has welcomed the Australian Government’s continued investment in Aboriginal and Torres Strait Islander children’s early development through ongoing funding for the Early Years Support (EYS) program, announced in the Mid-Year Economic and Fiscal Outlook (MYEFO).]]></description>
       <content:encoded><![CDATA[SNAICC – National Voice for our Children has welcomed the Australian Government’s continued investment in Aboriginal and Torres Strait Islander children’s early development through ongoing funding for the Early Years Support (EYS) program, announced in the Mid-Year Economic and Fiscal Outlook (MYEFO).]]></content:encoded>
-      <pubDate>Wed, 16 Dec 2026 21:34:30 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 01:59:21 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
       <media:content url="https://api.thesector.com.au/uploads/snaicc_eys_extension_cover_picflow_140060149b.webp" medium="image"/>
@@ -28,7 +28,7 @@
       <guid isPermaLink="true">https://thesector.com.au/article/esafety-report-big-tech-new-child-abuse-material-ai</guid>
       <description><![CDATA[New eSafety report finds big tech still falling short on spotting new child abuse material, including AI-generated content]]></description>
       <content:encoded><![CDATA[New eSafety report finds big tech still falling short on spotting new child abuse material, including AI-generated content]]></content:encoded>
-      <pubDate>Wed, 16 Dec 2026 20:34:30 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 00:59:21 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
     </item>
@@ -38,7 +38,27 @@
       <guid isPermaLink="true">https://thesector.com.au/article/eve-hawkes-cela-chair-engadine-preschool</guid>
       <description><![CDATA[Eve Hawkes steps down as CELA Chair after 32 years leading Engadine Preschool]]></description>
       <content:encoded><![CDATA[Eve Hawkes steps down as CELA Chair after 32 years leading Engadine Preschool]]></content:encoded>
-      <pubDate>Wed, 16 Dec 2026 19:34:30 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 23:59:21 GMT</pubDate>
+      <dc:creator><![CDATA[The Sector]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
+    </item>
+    <item>
+      <title><![CDATA[New interactive resource lets people explore how Australians think about the early years]]></title>
+      <link>https://thesector.com.au/article/new-interactive-resource-early-years-mindsets</link>
+      <guid isPermaLink="true">https://thesector.com.au/article/new-interactive-resource-early-years-mindsets</guid>
+      <description><![CDATA[New interactive resource lets people explore how Australians think about the early years]]></description>
+      <content:encoded><![CDATA[New interactive resource lets people explore how Australians think about the early years]]></content:encoded>
+      <pubDate>Wed, 16 Dec 2026 22:59:21 GMT</pubDate>
+      <dc:creator><![CDATA[The Sector]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
+    </item>
+    <item>
+      <title><![CDATA[How one shared reading of Hello Sydney grew into a months-long community investigation]]></title>
+      <link>https://thesector.com.au/article/how-one-shared-reading-of-hello-sydney-grew-into-a-months-long-community-investigation</link>
+      <guid isPermaLink="true">https://thesector.com.au/article/how-one-shared-reading-of-hello-sydney-grew-into-a-months-long-community-investigation</guid>
+      <description><![CDATA[How one shared reading of Hello Sydney grew into a months-long community investigation]]></description>
+      <content:encoded><![CDATA[How one shared reading of Hello Sydney grew into a months-long community investigation]]></content:encoded>
+      <pubDate>Wed, 16 Dec 2026 21:59:21 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
     </item>
@@ -63,42 +83,12 @@
       <category><![CDATA[Family Day Care]]></category>
     </item>
     <item>
-      <title><![CDATA[New interactive resource lets people explore how Australians think about the early years]]></title>
-      <link>https://thesector.com.au/article/new-interactive-resource-early-years-mindsets</link>
-      <guid isPermaLink="true">https://thesector.com.au/article/new-interactive-resource-early-years-mindsets</guid>
-      <description><![CDATA[New interactive resource lets people explore how Australians think about the early years]]></description>
-      <content:encoded><![CDATA[New interactive resource lets people explore how Australians think about the early years]]></content:encoded>
-      <pubDate>Wed, 16 Dec 2026 18:34:30 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-    </item>
-    <item>
-      <title><![CDATA[How one shared reading of Hello Sydney grew into a months-long community investigation]]></title>
-      <link>https://thesector.com.au/article/how-one-shared-reading-of-hello-sydney-grew-into-a-months-long-community-investigation</link>
-      <guid isPermaLink="true">https://thesector.com.au/article/how-one-shared-reading-of-hello-sydney-grew-into-a-months-long-community-investigation</guid>
-      <description><![CDATA[How one shared reading of Hello Sydney grew into a months-long community investigation]]></description>
-      <content:encoded><![CDATA[How one shared reading of Hello Sydney grew into a months-long community investigation]]></content:encoded>
-      <pubDate>Wed, 16 Dec 2026 17:34:30 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-    </item>
-    <item>
       <title><![CDATA[New children&#x27;s online privacy code covers family photo apps and early learning apps, but the rules don&#x27;t start until December 2027]]></title>
       <link>https://thesector.com.au/article/new-childrens-online-privacy-code-covers-family-photo-apps-and-early-learning-apps-but-the-rules-dont-start-until-december-2027</link>
       <guid isPermaLink="true">https://thesector.com.au/article/new-childrens-online-privacy-code-covers-family-photo-apps-and-early-learning-apps-but-the-rules-dont-start-until-december-2027</guid>
       <description><![CDATA[New children&#x27;s online privacy code covers family photo apps and early learning apps, but the rules don&#x27;t start until December 2027]]></description>
       <content:encoded><![CDATA[New children&#x27;s online privacy code covers family photo apps and early learning apps, but the rules don&#x27;t start until December 2027]]></content:encoded>
-      <pubDate>Wed, 16 Dec 2026 09:34:30 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-    </item>
-    <item>
-      <title><![CDATA[2026 in review: The ten most impactful ECEC news stories of the year]]></title>
-      <link>https://thesector.com.au/article/2026-in-review-top-ten-ecec-stories</link>
-      <guid isPermaLink="true">https://thesector.com.au/article/2026-in-review-top-ten-ecec-stories</guid>
-      <description><![CDATA[2026 in review: The ten most impactful ECEC news stories of the year]]></description>
-      <content:encoded><![CDATA[2026 in review: The ten most impactful ECEC news stories of the year]]></content:encoded>
-      <pubDate>Wed, 16 Dec 2026 08:34:30 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 13:59:21 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
     </item>
@@ -108,11 +98,21 @@
       <guid isPermaLink="true">https://thesector.com.au/article/fair-work-part-time-roster-rules-providers-30-april-2027</guid>
       <description><![CDATA[Approved providers, peak bodies and unions have until 30 April 2027 to put forward changes to part-time rules in the Children’s Services Award 2010, under directions issued by the Fair Work Commission on 9 December 2026. The Commission must still decide if alterations are to be made to the awards, and as yet there is no information on when any changes may come into force.]]></description>
       <content:encoded><![CDATA[Approved providers, peak bodies and unions have until 30 April 2027 to put forward changes to part-time rules in the Children’s Services Award 2010, under directions issued by the Fair Work Commission on 9 December 2026. The Commission must still decide if alterations are to be made to the awards, and as yet there is no information on when any changes may come into force.]]></content:encoded>
-      <pubDate>Wed, 16 Dec 2026 07:34:30 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 12:59:21 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
       <media:content url="https://api.thesector.com.au/uploads/i_Stock_2165490808_1c209d4d2f.webp" medium="image"/>
       <media:thumbnail url="https://api.thesector.com.au/uploads/i_Stock_2165490808_1c209d4d2f.webp"/>
+    </item>
+    <item>
+      <title><![CDATA[2026 in review: The ten most impactful ECEC news stories of the year]]></title>
+      <link>https://thesector.com.au/article/2026-in-review-top-ten-ecec-stories</link>
+      <guid isPermaLink="true">https://thesector.com.au/article/2026-in-review-top-ten-ecec-stories</guid>
+      <description><![CDATA[2026 in review: The ten most impactful ECEC news stories of the year]]></description>
+      <content:encoded><![CDATA[2026 in review: The ten most impactful ECEC news stories of the year]]></content:encoded>
+      <pubDate>Wed, 16 Dec 2026 11:59:21 GMT</pubDate>
+      <dc:creator><![CDATA[The Sector]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
     </item>
     <item>
       <title><![CDATA[Family day care inspections in three cities find most common breaches - The Sector]]></title>
@@ -221,16 +221,6 @@
       <description><![CDATA[Almost 2,000 early childhood educators move into primary school teaching each year - The Sector]]></description>
       <content:encoded><![CDATA[Almost 2,000 early childhood educators move into primary school teaching each year - The Sector]]></content:encoded>
       <pubDate>Wed, 09 Dec 2026 21:08:19 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-    </item>
-    <item>
-      <title><![CDATA[2026 National family day care winners celebrated for going above and beyond - The Sector]]></title>
-      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnbXQ4SlFxUXI0TkxrYS1DazMzSTVaTnAyWmJId3czZmdJdllHQml2THB6TFFyQUVhb1FXR3dzQVJNVGNLcVhOMW82UEdVd0FxTUlqVHltX3BySnpt?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnbXQ4SlFxUXI0TkxrYS1DazMzSTVaTnAyWmJId3czZmdJdllHQml2THB6TFFyQUVhb1FXR3dzQVJNVGNLcVhOMW82UEdVd0FxTUlqVHltX3BySnpt?oc=5</guid>
-      <description><![CDATA[2026 National family day care winners celebrated for going above and beyond - The Sector]]></description>
-      <content:encoded><![CDATA[2026 National family day care winners celebrated for going above and beyond - The Sector]]></content:encoded>
-      <pubDate>Wed, 02 Dec 2026 19:03:18 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
     </item>
@@ -375,6 +365,16 @@
       <category><![CDATA[Family Day Care]]></category>
     </item>
     <item>
+      <title><![CDATA[Child care sector faces further changes after shocking abuse exposed by Four Corners - ABC News & Headlines – Australian Broadcasting Corporation]]></title>
+      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxORmRGeXJ3alY3a0JUbU9RYlM5U2s4dE5ZbDVOcmhwMUpNU1VHUzRNdmN0X1BNTTlZS1F5X2FkdTZpbnlnTVdxU29KcTJYaXdNUU1nTTYtR3FXc2lVT1dIeXk1dWM0WXlDTnF2UFRRNzBob29wUGtIWTFmMjJ5YV9nOWNMb3M0NjVUeklDX2tnQnBEbW1rUzNUbGVNVEJQYWhiMWM4?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiowFBVV95cUxORmRGeXJ3alY3a0JUbU9RYlM5U2s4dE5ZbDVOcmhwMUpNU1VHUzRNdmN0X1BNTTlZS1F5X2FkdTZpbnlnTVdxU29KcTJYaXdNUU1nTTYtR3FXc2lVT1dIeXk1dWM0WXlDTnF2UFRRNzBob29wUGtIWTFmMjJ5YV9nOWNMb3M0NjVUeklDX2tnQnBEbW1rUzNUbGVNVEJQYWhiMWM4?oc=5</guid>
+      <description><![CDATA[Child care sector faces further changes after shocking abuse exposed by Four Corners - ABC News & Headlines – Australian Broadcasting Corporation]]></description>
+      <content:encoded><![CDATA[Child care sector faces further changes after shocking abuse exposed by Four Corners - ABC News & Headlines – Australian Broadcasting Corporation]]></content:encoded>
+      <pubDate>Thu, 29 Oct 2026 07:00:00 GMT</pubDate>
+      <dc:creator><![CDATA[Australian Broadcasting Corporation]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
+    </item>
+    <item>
       <title><![CDATA[Parents have one of Australia’s most important jobs, so why don’t we have policy for them?]]></title>
       <link>https://theconversation.com/parents-have-one-of-australias-most-important-jobs-so-why-dont-we-have-policy-for-them-293334</link>
       <guid isPermaLink="true">https://theconversation.com/parents-have-one-of-australias-most-important-jobs-so-why-dont-we-have-policy-for-them-293334</guid>
@@ -394,6 +394,16 @@
       <content:encoded><![CDATA[Early childhood training gets five-year deal in $560M TAFE deal - The Sector]]></content:encoded>
       <pubDate>Thu, 22 Oct 2026 18:18:03 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
+      <category><![CDATA[Family Day Care]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Orchard Early Learning Centre: Parents left in limbo as beloved Sydney child care shuts on less than an hour’s notice - Nine.com.au]]></title>
+      <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeUVrT1J3RmowT3pCWGtIeEtCVjlmcV9PSldlWVloZWNkUTJTclp1QlVEWlhIWlV2TmJuYWVNV0RKZ3JtREd1dXVJM0oxUGlINzd0aTBuMmRoNXlmdVNTWEFiZmNvVVJWOWFJWTlnczhaeWNlOVdvR0dJNDZBTFZsMlNOWlUyaTN1N3NBTlhURm5oWDgxMjh6Q1NtLU1IN2NNUzktVmJOQ0h6cUd2LVFjNnNXcjF5VUFxRXdmT3FvZ3dINUgtNHNLRA?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeUVrT1J3RmowT3pCWGtIeEtCVjlmcV9PSldlWVloZWNkUTJTclp1QlVEWlhIWlV2TmJuYWVNV0RKZ3JtREd1dXVJM0oxUGlINzd0aTBuMmRoNXlmdVNTWEFiZmNvVVJWOWFJWTlnczhaeWNlOVdvR0dJNDZBTFZsMlNOWlUyaTN1N3NBTlhURm5oWDgxMjh6Q1NtLU1IN2NNUzktVmJOQ0h6cUd2LVFjNnNXcjF5VUFxRXdmT3FvZ3dINUgtNHNLRA?oc=5</guid>
+      <description><![CDATA[Orchard Early Learning Centre: Parents left in limbo as beloved Sydney child care shuts on less than an hour’s notice - Nine.com.au]]></description>
+      <content:encoded><![CDATA[Orchard Early Learning Centre: Parents left in limbo as beloved Sydney child care shuts on less than an hour’s notice - Nine.com.au]]></content:encoded>
+      <pubDate>Thu, 22 Oct 2026 07:00:00 GMT</pubDate>
+      <dc:creator><![CDATA[Nine.com.au]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
     </item>
     <item>
@@ -503,16 +513,6 @@
       <description><![CDATA[Active supervision in six steps: creating safer, more responsive learning environments - The Sector]]></description>
       <content:encoded><![CDATA[Active supervision in six steps: creating safer, more responsive learning environments - The Sector]]></content:encoded>
       <pubDate>Wed, 07 Oct 2026 19:03:22 GMT</pubDate>
-      <dc:creator><![CDATA[The Sector]]></dc:creator>
-      <category><![CDATA[Family Day Care]]></category>
-    </item>
-    <item>
-      <title><![CDATA[2026 Excellence in Family Day Care Awards: regional winners announced - The Sector]]></title>
-      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxPWG5nSlpZTXRJOHFuNGVwckNIY1hYcVhTa2ExQXNqdi1kOE80NVR1eU9oVUhTcWpoZnViREZSaEVjV3d5NGh2NjA3WWk4N2ZVN1hKVU1QSjBLQnBXS3ltXzZ6QTRWRjdTUk5UZUdNU0ZuSmhPNktpUnU0MF94RUthbDVHSWxjUjIxZ1ZGZm9GYUMtVGFBVEs3SzZmWng4MV9zVWxr?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiowFBVV95cUxPWG5nSlpZTXRJOHFuNGVwckNIY1hYcVhTa2ExQXNqdi1kOE80NVR1eU9oVUhTcWpoZnViREZSaEVjV3d5NGh2NjA3WWk4N2ZVN1hKVU1QSjBLQnBXS3ltXzZ6QTRWRjdTUk5UZUdNU0ZuSmhPNktpUnU0MF94RUthbDVHSWxjUjIxZ1ZGZm9GYUMtVGFBVEs3SzZmWng4MV9zVWxr?oc=5</guid>
-      <description><![CDATA[2026 Excellence in Family Day Care Awards: regional winners announced - The Sector]]></description>
-      <content:encoded><![CDATA[2026 Excellence in Family Day Care Awards: regional winners announced - The Sector]]></content:encoded>
-      <pubDate>Mon, 05 Oct 2026 19:01:23 GMT</pubDate>
       <dc:creator><![CDATA[The Sector]]></dc:creator>
       <category><![CDATA[Family Day Care]]></category>
     </item>
